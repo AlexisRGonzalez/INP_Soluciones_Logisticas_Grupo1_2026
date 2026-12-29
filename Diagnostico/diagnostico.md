@@ -30,6 +30,3 @@ El proyecto corresponde a un emprendimiento en etapa inicial ubicado en *Talca, 
 1. Modelar el proceso actual en BPMN/AS-IS.bpmn reflejando la prospección y seguimiento sin automatización.
 2. Diseñar el proceso propuesto en BPMN/TO-BE.bpmn incorporando formularios, gateways de decisión e invocación al Web Service Java / External Worker.
 3. Definir los campos de los formularios en Flowable Forms para cada tarea de usuario.
-1. Modelar el proceso actual en BPMN/AS-IS.bpmn reflejando la prospección y seguimiento sin automatización.
-2. Diseñar el proceso propuesto en BPMN/TO-BE.bpmn incorporando formularios, gateways de decisión e invocación al Web Service Java / External Worker.
-3. Definir los campos de los formularios en Flowable Forms para cada tarea de usuario.
