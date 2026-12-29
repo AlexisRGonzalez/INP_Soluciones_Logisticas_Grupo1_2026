@@ -1,0 +1,20 @@
+# Compilados y dependencias Java / Maven / Gradle
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+
+# Entornos de desarrollo y archivos del sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Claves y configuraciones locales (nunca subir)
+.env
+*.local
+application-local.properties
