@@ -1,0 +1,113 @@
+<mxfile host="app.diagrams.net" modified="2026-12-31T03:40:00.000Z" agent="Mozilla/5.0" version="24.7.0" type="device">
+  <diagram id="arquitectura-entrega-1" name="Arquitectura Plataforma Soluciones Logisticas">
+    <mxGraphModel dx="1420" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Titulo -->
+        <mxCell id="title" value="Arquitectura de Integración — Plataforma de Prospección y Validación de Soluciones Logísticas" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="120" y="20" width="1260" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Leyenda -->
+        <mxCell id="leg_impl" value="IMPLEMENTADO (Entrega 1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontStyle=1;fontColor=#14532D;" vertex="1" parent="1">
+          <mxGeometry x="450" y="68" width="250" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_plan" value="PLANIFICADO (Entregas 2 a 4)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;dashed=1;fontStyle=1;fontColor=#78350F;" vertex="1" parent="1">
+          <mxGeometry x="740" y="68" width="260" height="32" as="geometry" />
+        </mxCell>
+
+        <!-- Actor -->
+        <mxCell id="actor" value="Emprendedor / Consultor&#xa;Ingeniería en Logística (Talca)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;strokeWidth=2;fontStyle=1;fontColor=#0C4A6E;" vertex="1" parent="1">
+          <mxGeometry x="590" y="120" width="280" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Capa Presentacion -->
+        <mxCell id="layer_ui" value="Capa de Presentación e Interacción Humana" style="swimlane;horizontal=1;startSize=28;fillColor=#F8FAFC;strokeColor=#94A3B8;rounded=1;fontStyle=1;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="80" y="205" width="1320" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="flowable_forms" value="[IMPLEMENTADO E1]&#xa;Flowable Forms (6 Formularios .form)&#xa;Registro Pyme, Viabilidad, Propuesta, Acuerdo y Piloto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontColor=#14532D;" vertex="1" parent="layer_ui">
+          <mxGeometry x="90" y="42" width="480" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="custom_ui" value="[PLANIFICADO E2-E4]&#xa;Aplicación Web Propia (Frontend SPA / Web App)&#xa;Reemplaza Flowable Forms + Mantenedores CRUD Directos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;dashed=1;fontColor=#78350F;" vertex="1" parent="layer_ui">
+          <mxGeometry x="740" y="42" width="500" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Capa Orquestacion BPMN -->
+        <mxCell id="layer_bpmn" value="Capa de Orquestación de Procesos de Negocio (BPMN 2.0)" style="swimlane;horizontal=1;startSize=28;fillColor=#F8FAFC;strokeColor=#94A3B8;rounded=1;fontStyle=1;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="80" y="360" width="1320" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="flowable_ent" value="[IMPLEMENTADO E1]&#xa;Flowable Enterprise (Work / Cloud Trial)&#xa;Proceso ejecutable TO-BE.bpmn + External Job REST API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontColor=#14532D;" vertex="1" parent="layer_bpmn">
+          <mxGeometry x="90" y="45" width="480" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="flowable_oss" value="[PLANIFICADO E2-E4]&#xa;Flowable Engine OSS 7.2 (sobre Apache Tomcat 10 :8080)&#xa;Migración del proceso TO-BE.bpmn y exposición REST API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;dashed=1;fontColor=#78350F;" vertex="1" parent="layer_bpmn">
+          <mxGeometry x="740" y="45" width="500" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Capa Workers -->
+        <mxCell id="layer_workers" value="Capa de Integración Asíncrona (External Workers Java)" style="swimlane;horizontal=1;startSize=28;fillColor=#F8FAFC;strokeColor=#94A3B8;rounded=1;fontStyle=1;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="80" y="525" width="1320" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="worker_1" value="[IMPLEMENTADO E1 — Proyecto-2 :8082]&#xa;ValidacionProspectoLogisticoWorker (Spring Boot)&#xa;Tópico BPMN: validar-prospecto-logistico" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontColor=#14532D;" vertex="1" parent="layer_workers">
+          <mxGeometry x="90" y="42" width="480" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="worker_2" value="[PLANIFICADO E2-E3]&#xa;Workers de Oportunidades y Cierre de Pruebas Piloto&#xa;Sincronización de acuerdos y resultados de validación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;dashed=1;fontColor=#78350F;" vertex="1" parent="layer_workers">
+          <mxGeometry x="740" y="42" width="500" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Capa Servicios y Datos -->
+        <mxCell id="layer_services" value="Capa de Servicios Web de Dominio (Java REST) y Persistencia" style="swimlane;horizontal=1;startSize=28;fillColor=#F8FAFC;strokeColor=#94A3B8;rounded=1;fontStyle=1;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="80" y="680" width="1320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ws_1" value="[IMPLEMENTADO E1 — Proyecto-1 :8081]&#xa;Servicio REST Prospección y Elegibilidad (Spring Boot)&#xa;POST /api/v1/prospectos/evaluar-elegibilidad | GET /api/v1/prospectos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontColor=#14532D;" vertex="1" parent="layer_services">
+          <mxGeometry x="90" y="42" width="480" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="mem_store" value="[IMPLEMENTADO E1]&#xa;Repositorio en Memoria (ConcurrentHashMap)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontColor=#14532D;" vertex="1" parent="layer_services">
+          <mxGeometry x="210" y="135" width="240" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="ws_2" value="[PLANIFICADO E2-E3 — Proyecto-3]&#xa;Servicios REST de Oportunidades, Propuestas y Pruebas Piloto&#xa;/api/v1/oportunidades | /api/v1/pilotos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;dashed=1;fontColor=#78350F;" vertex="1" parent="layer_services">
+          <mxGeometry x="740" y="42" width="500" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="db_rel" value="[PLANIFICADO E2-E4]&#xa;Base de Datos Relacional (PostgreSQL / MySQL)&#xa;Prospectos, Interacciones, Oportunidades y Pilotos" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=2;dashed=1;fontColor=#78350F;" vertex="1" parent="layer_services">
+          <mxGeometry x="850" y="135" width="280" height="68" as="geometry" />
+        </mxCell>
+
+        <!-- Relaciones -->
+        <mxCell id="e1" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#15803D;" edge="1" parent="1" source="actor" target="flowable_forms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="HTTPS (Entrega 2+)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;strokeColor=#D97706;" edge="1" parent="1" source="actor" target="custom_ui">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="UserTasks / Variables" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#15803D;" edge="1" parent="1" source="flowable_forms" target="flowable_ent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="REST /acquire/jobs y /complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#15803D;" edge="1" parent="1" source="worker_1" target="flowable_ent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="HTTP REST JSON (:8081)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#15803D;" edge="1" parent="1" source="worker_1" target="ws_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#15803D;" edge="1" parent="1" source="ws_1" target="mem_store">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="REST BPMN API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;strokeColor=#D97706;" edge="1" parent="1" source="custom_ui" target="flowable_oss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="CRUD / Consultas Directas (sin BPMN)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;strokeColor=#D97706;" edge="1" parent="1" source="custom_ui" target="ws_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="Polling REST" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;strokeColor=#D97706;" edge="1" parent="1" source="worker_2" target="flowable_oss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="HTTP REST JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;strokeColor=#D97706;" edge="1" parent="1" source="worker_2" target="ws_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="JPA / JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;strokeColor=#D97706;" edge="1" parent="1" source="ws_2" target="db_rel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
