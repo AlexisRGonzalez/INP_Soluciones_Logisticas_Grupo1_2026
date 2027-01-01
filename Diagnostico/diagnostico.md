@@ -1,32 +1,55 @@
-# Diagnóstico Inicial — Plataforma de Prospección y Validación de Soluciones Logísticas
+# Diagnóstico de la Situación Actual y Registro de Supuestos
 
-## 1. Contexto del caso
-El proyecto corresponde a un emprendimiento en etapa inicial ubicado en *Talca, Chile*, orientado a la prospección y validación de soluciones logísticas para pymes. Actualmente no cuenta con un producto comercial cerrado; su foco inmediato es identificar empresas potenciales, levantar dolores o necesidades operacionales reales y validar oportunidades que puedan derivar en una prueba piloto, manteniendo un registro formal de interacciones y resultados.
+**Proyecto:** Plataforma de Prospección y Validación de Soluciones Logísticas  
+**Asignatura:** Servicio Disciplinar — Integración de Plataformas
 
-## 2. Hechos confirmados
-* El emprendimiento opera en Talca y se encuentra en fase de validación temprana (sin producto comercial definitivo).
-* El objetivo principal del proceso es prospectar pymes, descubrir necesidades logísticas u operacionales y evaluar la viabilidad de propuestas o pruebas piloto.
-* Se requiere un registro formal y trazable de cada interacción con el prospecto y de los resultados obtenidos.
-* La Entrega 1 contempla el modelamiento de procesos BPMN (AS-IS y TO-BE), el prototipo en Flowable Enterprise con Flowable Forms y la integración inicial con servicios externos (Web Service Java y External Worker).
-* La arquitectura proyecta una migración posterior hacia Flowable OSS con interfaz propia desde la Entrega 2.
+---
 
-## 3. Preguntas pendientes (por definir con el cliente / docente)
-* ¿Cuál es el rubro o giro prioritario de las pymes objetivo en Talca (distribución, bodegaje, comercio local, agroindustria, etc.)?
-* ¿Cuáles son los criterios formales de descarte de un prospecto (presupuesto, tamaño de flota, volumen de despachos, falta de interés)?
-* ¿Cuál será el canal oficial de envío de propuestas y confirmación de respuesta (correo electrónico, formulario web, WhatsApp)?
-* ¿Cuál es la disponibilidad y configuración exacta del entorno de Flowable Enterprise asignado al curso?
-* ¿Qué nivel de detalle técnico o comercial debe incluir la propuesta preliminar antes de aprobar una prueba piloto?
+## 1. Contexto del Caso y Etapa del Emprendimiento
 
-## 4. Supuestos justificados
+El proyecto aborda la necesidad de un profesional de Ingeniería en Logística que busca desarrollar soluciones tecnológicas para pequeñas empresas, iniciando operaciones en la ciudad de Talca.
 
-| Supuesto | Fundamento | Decisión que permite tomar | Impacto en el diseño (BPMN / Datos) |
-| :--- | :--- | :--- | :--- |
-| *Un fundador / consultor lidera inicialmente la prospección y el seguimiento.* | El emprendimiento está en etapa inicial y no hay evidencia de un equipo comercial amplio. | Acotar la cantidad de roles/carriles en la operación inicial. | En el BPMN se utiliza un pool principal con carriles acotados (ej. Consultor / Prospección y Gestión / Validación), evitando sobre-ingeniería. |
-| *El paso a prueba piloto exige al menos una necesidad logística documentada y la validación del interlocutor.* | Evita invertir tiempo y recursos en pilotos sin alcance claro ni compromiso real de la pyme. | Definir una regla de negocio objetiva antes de avanzar de etapa. | Condiciona el gateway exclusivo de evaluación en el modelo TO-BE (¿Califica para piloto? Sí / No) y exige campos obligatorios en el formulario. |
-| *Las interacciones iniciales se registran manualmente mediante formularios estructurados en Flowable Forms.* | En Entrega 1 aún no se implementa una aplicación web propia ni integración directa con un CRM externo. | Centralizar la captura de datos en la herramienta disponible para esta etapa. | Estandariza las variables del proceso (empresa, contacto, dolor detectado, fecha, estado, decisión) y facilita la futura migración a OSS. |
-| *El descarte o aplazamiento de un prospecto no borra su historial.* | Conviene conservar trazabilidad para análisis posteriores o futuros recontactos. | Cerrar la instancia con estado registrado en vez de eliminarla. | El flujo TO-BE considera eventos de fin diferenciados o un registro final de estado (Descartado / En seguimiento / Piloto aprobado). |
+* **Etapa actual:** Exploración temprana de clientes y validación de problemas. El emprendimiento aún no dispone de un producto comercial cerrado ni ha acotado su enfoque a un único rubro económico.
+* **Objetivo operativo:** Identificar pequeñas empresas con problemáticas logísticas u operacionales en áreas como inventario, almacenamiento, transporte, distribución, gestión de pedidos o relación con proveedores, y validar propuestas de solución de bajo costo mediante acuerdos de colaboración y pruebas piloto.
+* **Alcance funcional:** El sistema se centra en dar estructura y trazabilidad al flujo completo desde la prospección inicial y el levantamiento de necesidades hasta la formulación de propuestas, ejecución de pruebas piloto y decisión de validación, evitando operar como un CRM de ventas tradicional sobre productos ya cerrados.
 
-## 5. Próximos pasos
-1. Modelar el proceso actual en BPMN/AS-IS.bpmn reflejando la prospección y seguimiento sin automatización.
-2. Diseñar el proceso propuesto en BPMN/TO-BE.bpmn incorporando formularios, gateways de decisión e invocación al Web Service Java / External Worker.
-3. Definir los campos de los formularios en Flowable Forms para cada tarea de usuario.
+---
+
+## 2. Hechos Confirmados en los Antecedentes
+
+### Prospección y levantamiento de necesidades
+1. Aún no se ha definido de forma cerrada el segmento específico de pequeñas empresas ni el subproceso logístico definitivo a abordar.
+2. Actualmente no existe un mecanismo formal para registrar empresas prospecto, clasificarlas según sus características, identificar interlocutores ni ordenar las gestiones de contacto.
+3. No se cuenta con un soporte estructurado para documentar los problemas levantados en entrevistas ni para consultar el historial de actividades y estado actual de cada empresa contactada.
+4. Al cierre de la etapa de prospección, cada empresa debe quedar clasificada en uno de tres estados: descartada, pendiente de seguimiento u oportunidad sujeta a evaluación.
+
+### Gestión de oportunidades y validación con empresas piloto
+5. No existe un procedimiento formal para convertir las necesidades detectadas durante la prospección en oportunidades concretas de desarrollo.
+6. Tampoco existe registro estructurado para documentar propuestas de solución potencial, propuestas de colaboración enviadas, condiciones acordadas con las empresas, coordinación de pruebas piloto ni resultados observados en terreno.
+7. El ciclo de validación con empresas piloto debe concluir trazablemente en uno de cuatro desenlaces: oportunidad descartada, propuesta que requiere ajustes o nuevas pruebas, solución validada para continuar su desarrollo o relación con proyección comercial hacia un futuro cliente.
+
+---
+
+## 3. Preguntas Pendientes
+
+Del análisis de los antecedentes surgen definiciones operativas que requieren confirmación con el emprendedor:
+
+1. **Estructura de trabajo:** ¿El profesional realiza de manera individual todas las tareas de prospección, análisis y seguimiento de pilotos, o participan colaboradores con responsabilidades diferenciadas?
+2. **Atributos mínimos de registro:** ¿Qué datos básicos de identificación y tamaño de empresa son obligatorios para perfilar a una pyme candidata en Talca?
+3. **Política de contacto y seguimiento:** ¿Cuáles son los canales habituales de acercamiento y qué plazo sin respuesta determina que un prospecto pase a seguimiento pendiente o descarte?
+4. **Criterios de viabilidad:** ¿Qué factores técnicos u operacionales definen que un problema detectado justifique diseñar una propuesta de solución?
+5. **Condiciones de las pruebas piloto:** ¿Qué duración promedio tienen los pilotos, qué compromisos mínimos se acuerdan con la empresa y qué indicadores definen que una prueba fue exitosa?
+
+---
+
+## 4. Supuestos de Diseño
+
+Para estructurar los modelos de proceso y la integración técnica frente a la información pendiente, se adoptan los siguientes supuestos:
+
+| ID | Supuesto | Fundamento | Decisión adoptada | Impacto en el diseño |
+| :-: | :--- | :--- | :--- | :--- |
+| **S1** | **Ejecución centralizada en el consultor fundador:** El ingeniero en logística asume las tareas humanas del flujo de negocio en interacción con los representantes de las pymes. | Los antecedentes describen la iniciativa individual de un profesional en etapa temprana sin mencionar departamentos internos. | Asignar las tareas humanas del proceso al usuario ejecutor y delegar validaciones repetitivas a servicios automatizados. | En `TO-BE.bpmn` las tareas de usuario quedan asignadas al iniciador del proceso, incorporando una tarea automática gestionada mediante External Worker. |
+| **S2** | **Ficha estándar de prospección logística:** Cada pyme se registra con razón social, RUT, comuna, rubro, datos de contacto, canal de acercamiento y descripción del problema operacional. | El caso requiere capturar antecedentes básicos, clasificar empresas, identificar interlocutores y registrar canales de contacto. | Estandarizar los datos de entrada desde el inicio para automatizar la verificación y clasificación preliminar por área logística. | Define la estructura de `formularioRegistroPyme.form` y el contrato JSON de la operación `POST /api/v1/prospectos/evaluar-elegibilidad`. |
+| **S3** | **Operación actual mediante canales informales y apuntes dispersos:** Hoy los acercamientos ocurren por correo, teléfono o mensajería, registrando información en notas no centralizadas. | El documento establece la ausencia total de mecanismos formales de registro, seguimiento y evaluación. | Modelar en el diagrama `AS-IS` actividades manuales sin atribuir sistemas ni bases de datos inexistentes. | `AS-IS.bpmn` refleja los puntos donde las conversaciones quedan sin seguimiento o los pilotos informales terminan sin evaluación documentada. |
+| **S4** | **Compuertas de control previas a propuesta y piloto:** Solo se elabora propuesta cuando la necesidad es evaluada como viable, y solo se inicia un piloto tras contar con aceptación y condiciones acordadas. | Los antecedentes secuencian primero la evaluación de viabilidad, luego la propuesta y acuerdo de condiciones, y finalmente la prueba piloto. | Incorporar puntos explícitos de decisión que filtren el esfuerzo del emprendedor y permitan iterar propuestas tras el piloto. | `TO-BE.bpmn` incluye compuertas exclusivas para evaluación inicial, aceptación de piloto y dictamen post-piloto con flujo iterativo de ajuste. |
+| **S5** | **Separación entre proceso BPMN principal y consultas de apoyo:** El motor BPMN orquesta el ciclo de descubrimiento y validación, mientras que las consultas y listados se atienden directamente por servicios REST. | Criterio de integración de plataformas orientado a modelar en BPMN únicamente procesos clave del negocio. | Evitar sobrecargar el diagrama BPMN con operaciones simples de lectura o mantención de registros. | El catálogo de servicios distingue endpoints invocados desde Flowable vía External Worker de aquellos destinados a consumo directo por aplicaciones cliente. |
