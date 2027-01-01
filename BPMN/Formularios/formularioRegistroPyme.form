@@ -1,0 +1,168 @@
+{
+  "rows": [
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Nombre o Razón Social de la Pyme",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{nombreEmpresa}}",
+          "id": "nombreEmpresa",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "RUT de la Empresa",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{rutEmpresa}}",
+          "id": "rutEmpresa",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Ciudad / Comuna",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{ciudadComuna}}",
+          "id": "ciudadComuna",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Rubro o Actividad Económica",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{rubroEmpresa}}",
+          "id": "rubroEmpresa",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Nombre de Contacto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{nombreContacto}}",
+          "id": "nombreContacto",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Cargo o Rol del Contacto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{cargoContacto}}",
+          "id": "cargoContacto",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Correo o Teléfono de Contacto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{correoContacto}}",
+          "id": "correoContacto",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Canal de Acercamiento",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{canalAcercamiento}}",
+          "id": "canalAcercamiento",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Problemas y Necesidades Logísticas Identificadas",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{problemaDetectado}}",
+          "type": "textarea",
+          "id": "problemaDetectado"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "key": "formularioRegistroPyme",
+    "name": "Formulario registro pyme",
+    "description": "Captura inicial de empresa prospecto en Talca, interlocutor, canal de acercamiento y dolor logístico detectado.",
+    "version": "3",
+    "modelType": "form",
+    "flowableDesignVersion": 3110,
+    "palette": "flowable-work-form-palette"
+  }
+}

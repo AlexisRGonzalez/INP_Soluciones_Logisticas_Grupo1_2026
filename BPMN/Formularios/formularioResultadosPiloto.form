@@ -1,0 +1,104 @@
+{
+  "rows": [
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Periodo y Alcance Ejecutado en la Prueba Piloto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{fechasEjecucionPiloto}}",
+          "id": "fechasEjecucionPiloto",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Observaciones y Resultados Obtenidos durante la Prueba Piloto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{observacionesPiloto}}",
+          "type": "textarea",
+          "id": "observacionesPiloto"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Comentarios del Representante y Usuarios de la Pyme",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{retroalimentacionEmpresa}}",
+          "type": "textarea",
+          "id": "retroalimentacionEmpresa"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Grado de Ajuste a la Necesidad",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{respondeNecesidad}}",
+          "id": "respondeNecesidad",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Decisión Post-Piloto (Validada / Ajustar / Descartada)",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{decisionPostPiloto}}",
+          "id": "decisionPostPiloto",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "key": "formularioResultadosPiloto",
+    "name": "Formulario evaluación resultados piloto",
+    "description": "Documenta la ejecución de la prueba piloto, observaciones obtenidas y la determinación final sobre la solución.",
+    "version": "1",
+    "modelType": "form",
+    "flowableDesignVersion": 3110,
+    "palette": "flowable-work-form-palette"
+  }
+}

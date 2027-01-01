@@ -1,0 +1,153 @@
+{
+  "rows": [
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Código de Evaluación",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{codigoEvaluacion}}",
+          "id": "codigoEvaluacion",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Pyme Prospecto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{nombreEmpresa}}",
+          "id": "nombreEmpresa",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 4,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Área Logística Clasificada Automáticamente",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{categoriaLogisticaSugerida}}",
+          "id": "categoriaLogisticaSugerida",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 4,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Nivel de Prioridad Sugerido",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{nivelPrioridad}}",
+          "id": "nivelPrioridad",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 4,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Puntaje de Elegibilidad (0-100)",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{puntajePrioridad}}",
+          "id": "puntajePrioridad",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Pre-Diagnóstico Automático del Servicio de Prospección",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{recomendacionAutomatica}}",
+          "type": "textarea",
+          "id": "recomendacionAutomatica"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Evaluación Técnica del Consultor Logístico",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{analisisConsultor}}",
+          "type": "textarea",
+          "id": "analisisConsultor"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Decisión de Evaluación (Viable / Pendiente / Descartado)",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{decisionEvaluacion}}",
+          "id": "decisionEvaluacion",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "key": "formularioRevisionViabilidad",
+    "name": "Formulario revisión viabilidad",
+    "description": "Muestra el pre-diagnóstico del Web Service Java vía External Worker y registra la decisión sobre el prospecto.",
+    "version": "3",
+    "modelType": "form",
+    "flowableDesignVersion": 3110,
+    "palette": "flowable-work-form-palette"
+  }
+}

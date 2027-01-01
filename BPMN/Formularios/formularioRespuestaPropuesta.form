@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": false,
+          "enabled": false,
+          "visible": true,
+          "ignore": false,
+          "label": "Propuesta Evaluada por la Pyme",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{tituloPropuesta}}",
+          "id": "tituloPropuesta",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Respuesta y Comentarios del Representante de la Pyme",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{comentariosEmpresaPropuesta}}",
+          "type": "textarea",
+          "id": "comentariosEmpresaPropuesta"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Condiciones de Colaboración Acordadas",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{condicionesAcordadas}}",
+          "type": "textarea",
+          "id": "condicionesAcordadas"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Acepta Prueba Piloto (Si / No)",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{aceptaPiloto}}",
+          "id": "aceptaPiloto",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "key": "formularioRespuestaPropuesta",
+    "name": "Formulario respuesta propuesta y acuerdo piloto",
+    "description": "Registra la respuesta oficial de la empresa prospecto y las condiciones acordadas para colaborar.",
+    "version": "1",
+    "modelType": "form",
+    "flowableDesignVersion": 3110,
+    "palette": "flowable-work-form-palette"
+  }
+}

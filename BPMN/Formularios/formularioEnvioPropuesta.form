@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Título de la Propuesta de Solución Potencial",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{tituloPropuesta}}",
+          "id": "tituloPropuesta",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Problema Específico que Busca Resolver",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{problemaObjetivo}}",
+          "type": "textarea",
+          "id": "problemaObjetivo"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Principales Características de la Solución Propuesta",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{caracteristicasSolucion}}",
+          "type": "textarea",
+          "id": "caracteristicasSolucion"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Propuesta de Colaboración y Duración de la Prueba Piloto",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{alcancePilotoPropuesto}}",
+          "type": "textarea",
+          "id": "alcancePilotoPropuesto"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 6,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Canal / Instancia de Presentación a la Empresa",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{canalPresentacionPropuesta}}",
+          "id": "canalPresentacionPropuesta",
+          "type": "text"
+        },
+        {
+          "designInfo": { "stencilSuperIds": ["base-date"], "stencilId": "cloud-date" },
+          "size": 6,
+          "extraSettings": {
+            "validationPanelDisplay": "show",
+            "disableWeekends": false,
+            "calendarStartDay": "monday",
+            "enableTime": false,
+            "storeWithoutTime": true
+          },
+          "isRequired": false,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Fecha de Presentación",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{fechaEnvioPropuesta}}",
+          "id": "fechaEnvioPropuesta",
+          "type": "date"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "key": "formularioEnvioPropuesta",
+    "name": "Formulario envio propuesta",
+    "description": "Registra la propuesta de solución potencial y las condiciones ofrecidas para una prueba piloto.",
+    "version": "3",
+    "modelType": "form",
+    "flowableDesignVersion": 3110,
+    "palette": "flowable-work-form-palette"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text"], "stencilId": "cloud-text" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Causal Principal de Descarte",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{motivoDescarte}}",
+          "id": "motivoDescarte",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-text-area"], "stencilId": "cloud-text-area" },
+          "size": 12,
+          "extraSettings": { "validationPanelDisplay": "show", "useDelay": true, "delay": 200 },
+          "isRequired": true,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Observaciones y Antecedentes de Cierre para Historial",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{detalleDescarte}}",
+          "type": "textarea",
+          "id": "detalleDescarte"
+        }
+      ]
+    },
+    {
+      "cols": [
+        {
+          "designInfo": { "stencilSuperIds": ["base-date"], "stencilId": "cloud-date" },
+          "size": 12,
+          "extraSettings": {
+            "validationPanelDisplay": "show",
+            "disableWeekends": false,
+            "calendarStartDay": "monday",
+            "enableTime": false,
+            "storeWithoutTime": true
+          },
+          "isRequired": false,
+          "enabled": true,
+          "visible": true,
+          "ignore": false,
+          "label": "Fecha de Registro de Descarte",
+          "labelAlign": "top",
+          "tabIndex": 0,
+          "value": "{{fechaCierreDescarte}}",
+          "id": "fechaCierreDescarte",
+          "type": "date"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "key": "formularioRegistroRechazo",
+    "name": "Formulario registro rechazo",
+    "description": "Documenta formalmente la causal de descarte del prospecto conservando el historial.",
+    "version": "3",
+    "modelType": "form",
+    "flowableDesignVersion": 3110,
+    "palette": "flowable-work-form-palette"
+  }
+}
