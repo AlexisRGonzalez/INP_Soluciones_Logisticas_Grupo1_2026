@@ -14,7 +14,8 @@ build/
 .DS_Store
 Thumbs.db
 
-# Claves y configuraciones locales (nunca subir)
+# Configuraciones y paquetes locales
 .env
 *.local
 application-local.properties
+*.zip
